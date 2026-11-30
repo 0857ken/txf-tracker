@@ -1,100 +1,100 @@
 {
-  "updated_at": "2026-11-27 17:25:14",
+  "updated_at": "2026-11-30 17:25:48",
   "prices": {
     "00685l": {
-      "price": 8.18,
-      "prev_close": 7.18,
-      "change": 1.0,
-      "change_pct": 13.93,
-      "as_of": "2026-11-27 13:30:00"
+      "price": 8.91,
+      "prev_close": 8.61,
+      "change": 0.3,
+      "change_pct": 3.48,
+      "as_of": "2026-11-30 13:30:01"
     },
     "1595": {
-      "price": 50.8,
-      "prev_close": 43.7,
-      "change": 7.1,
-      "change_pct": 16.25,
-      "as_of": "2026-11-27 13:30:11"
+      "price": 53.2,
+      "prev_close": 48.05,
+      "change": 5.15,
+      "change_pct": 10.72,
+      "as_of": "2026-11-30 13:30:10"
     },
     "1815": {
-      "price": 103.5,
-      "prev_close": 102.5,
+      "price": 113.5,
+      "prev_close": 112.5,
       "change": 1.0,
-      "change_pct": 0.98,
-      "as_of": "2026-11-27 13:30:06"
+      "change_pct": 0.89,
+      "as_of": "2026-11-30 13:30:06"
     },
     "2368": {
-      "price": 929.0,
-      "prev_close": 782.0,
-      "change": 147.0,
-      "change_pct": 18.8,
-      "as_of": "2026-11-27 13:30:04"
+      "price": 1020.0,
+      "prev_close": 860.0,
+      "change": 160.0,
+      "change_pct": 18.6,
+      "as_of": "2026-11-30 13:30:02"
     },
     "3305": {
-      "price": 96.2,
-      "prev_close": 89.0,
-      "change": 7.2,
-      "change_pct": 8.09,
-      "as_of": "2026-11-27 13:30:11"
+      "price": 105.5,
+      "prev_close": 97.9,
+      "change": 7.6,
+      "change_pct": 7.76,
+      "as_of": "2026-11-30 13:30:21"
     },
     "3715": {
-      "price": 139.5,
-      "prev_close": 124.5,
-      "change": 15.0,
-      "change_pct": 12.05,
-      "as_of": "2026-11-27 13:30:12"
+      "price": 153.0,
+      "prev_close": 136.5,
+      "change": 16.5,
+      "change_pct": 12.09,
+      "as_of": "2026-11-30 13:30:11"
     },
     "6924": {
-      "price": 126.0,
-      "prev_close": 116.0,
-      "change": 10.0,
-      "change_pct": 8.62,
-      "as_of": "2026-11-27 13:08:06"
+      "price": 127.0,
+      "prev_close": 127.5,
+      "change": -0.5,
+      "change_pct": -0.39,
+      "as_of": "2026-11-30 13:30:14"
     },
     "8021": {
-      "price": 257.5,
-      "prev_close": 247.0,
-      "change": 10.5,
-      "change_pct": 4.25,
-      "as_of": "2026-11-27 13:30:26"
+      "price": 283.0,
+      "prev_close": 271.5,
+      "change": 11.5,
+      "change_pct": 4.24,
+      "as_of": "2026-11-30 13:30:14"
     },
     "1727": {
-      "price": 67.5,
-      "prev_close": 59.6,
-      "change": 7.9,
-      "change_pct": 13.26,
-      "as_of": "2026-11-27 13:30:37"
+      "price": 71.0,
+      "prev_close": 65.5,
+      "change": 5.5,
+      "change_pct": 8.4,
+      "as_of": "2026-11-30 13:30:25"
     },
     "2059": {
-      "price": 7025.0,
-      "prev_close": 5640.0,
-      "change": 1385.0,
-      "change_pct": 24.56,
-      "as_of": "2026-11-27 13:30:26"
+      "price": 7605.0,
+      "prev_close": 6200.0,
+      "change": 1405.0,
+      "change_pct": 22.66,
+      "as_of": "2026-11-30 13:30:15"
     },
     "4169": {
       "price": null,
       "error": "HTTP Error 404: Not Found"
     },
     "6213": {
-      "price": 416.0,
-      "prev_close": 391.0,
-      "change": 25.0,
-      "change_pct": 6.39,
-      "as_of": "2026-11-27 13:30:05"
+      "price": 447.0,
+      "prev_close": 430.0,
+      "change": 17.0,
+      "change_pct": 3.95,
+      "as_of": "2026-11-30 13:30:05"
     },
     "2351": {
-      "price": 113.0,
-      "prev_close": 108.0,
-      "change": 5.0,
-      "change_pct": 4.63,
-      "as_of": "2026-11-27 13:30:34"
+      "price": 123.0,
+      "prev_close": 118.5,
+      "change": 4.5,
+      "change_pct": 3.8,
+      "as_of": "2026-11-30 13:30:37"
     },
     "5439": {
-      "price": 127.5,
-      "prev_close": 122.0,
-      "change": 5.5,
-      "change_pct": 4.51,
-      "as_of": "2026-11-27 13:30:09"
+      "price": 135.0,
+      "prev_close": 134.0,
+      "change": 1.0,
+      "change_pct": 0.75,
+      "as_of": "2026-11-30 13:30:09"
     }
   }
 }
