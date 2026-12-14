@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Fubon Neo / Fugle Market Data",
-  "collected_at": "2026-12-14 10:35:38",
+  "collected_at": "2026-12-14 11:05:27",
   "quote": {
     "date": "2026-12-14",
     "type": "EQUITY",
@@ -17,32 +17,32 @@
     "highTime": 1797210291555574,
     "lowPrice": 86.75,
     "lowTime": 1797214353985386,
-    "closePrice": 87.5,
-    "closeTime": 1797215735273664,
-    "avgPrice": 87.88,
-    "change": 1.35,
-    "changePercent": 1.57,
+    "closePrice": 87.05,
+    "closeTime": 1797217526591124,
+    "avgPrice": 87.82,
+    "change": 0.9,
+    "changePercent": 1.04,
     "amplitude": 2.26,
-    "lastPrice": 87.5,
+    "lastPrice": 87.05,
     "lastSize": 1,
     "isContinuous": true,
-    "lastUpdated": 1797215737216506,
-    "serial": 10445315,
+    "lastUpdated": 1797217526591124,
+    "serial": 12137061,
     "total": {
-      "tradeValue": 8021699400,
-      "tradeVolume": 91284,
-      "tradeVolumeAtBid": 38942,
-      "tradeVolumeAtAsk": 50227,
-      "transaction": 13694,
-      "time": 1797215735273664
+      "tradeValue": 8833154350,
+      "tradeVolume": 100584,
+      "tradeVolumeAtBid": 43769,
+      "tradeVolumeAtAsk": 54700,
+      "transaction": 15447,
+      "time": 1797217526591124
     },
     "lastTrade": {
-      "bid": 87.45,
-      "ask": 87.5,
-      "price": 87.5,
+      "bid": 87,
+      "ask": 87.05,
+      "price": 87.05,
       "size": 1,
-      "time": 1797215735273664,
-      "serial": 10443948
+      "time": 1797217526591124,
+      "serial": 12137061
     }
   }
 }
