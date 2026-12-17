@@ -1,129 +1,153 @@
 {
   "schema_version": 1,
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T10:42:20.469Z",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T07:39:32.928Z",
   "source": "TAIFEX official same-day contract settlements",
-  "fubon_close_date": "2026-12-16",
-  "fubon_collected_at": "2026-12-16 13:35:24",
+  "fubon_close_date": "2026-12-17",
+  "fubon_collected_at": "2026-12-17 13:35:08",
   "rows": [
     {
       "product": "TX",
       "month": "2027-01",
-      "date": "2026-12-16",
-      "mark": 36914,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38537,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TX",
       "month": "2027-02",
-      "date": "2026-12-16",
-      "mark": 37047,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38651,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TX",
       "month": "2027-03",
-      "date": "2026-12-16",
-      "mark": 37160,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38750,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TX",
       "month": "2027-06",
-      "date": "2026-12-16",
-      "mark": 37488,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 39110,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TX",
       "month": "2027-09",
-      "date": "2026-12-16",
-      "mark": 37408,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 39027,
+      "markAt": "2026-12-17T13:45:00+08:00",
+      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+    },
+    {
+      "product": "TX",
+      "month": "2027-12",
+      "date": "2026-12-17",
+      "mark": 39362,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "MTX",
       "month": "2027-01",
-      "date": "2026-12-16",
-      "mark": 36914,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38537,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "MTX",
       "month": "2027-02",
-      "date": "2026-12-16",
-      "mark": 37047,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38651,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "MTX",
       "month": "2027-03",
-      "date": "2026-12-16",
-      "mark": 37160,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38750,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "MTX",
       "month": "2027-06",
-      "date": "2026-12-16",
-      "mark": 37488,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 39110,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "MTX",
       "month": "2027-09",
-      "date": "2026-12-16",
-      "mark": 37408,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 39027,
+      "markAt": "2026-12-17T13:45:00+08:00",
+      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+    },
+    {
+      "product": "MTX",
+      "month": "2027-12",
+      "date": "2026-12-17",
+      "mark": 39362,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TMF",
       "month": "2027-01",
-      "date": "2026-12-16",
-      "mark": 36914,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38537,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TMF",
       "month": "2027-02",
-      "date": "2026-12-16",
-      "mark": 37047,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38651,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TMF",
       "month": "2027-03",
-      "date": "2026-12-16",
-      "mark": 37160,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 38750,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TMF",
       "month": "2027-06",
-      "date": "2026-12-16",
-      "mark": 37488,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 39110,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     },
     {
       "product": "TMF",
       "month": "2027-09",
-      "date": "2026-12-16",
-      "mark": 37408,
-      "markAt": "2026-12-16T13:45:00+08:00",
+      "date": "2026-12-17",
+      "mark": 39027,
+      "markAt": "2026-12-17T13:45:00+08:00",
+      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+    },
+    {
+      "product": "TMF",
+      "month": "2027-12",
+      "date": "2026-12-17",
+      "mark": 39362,
+      "markAt": "2026-12-17T13:45:00+08:00",
       "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
     }
   ]
