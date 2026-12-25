@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T06:56:07.197Z",
+  "updated_at": "2026-12-25T00:28:49.589Z",
   "source": "TAIFEX official same-day contract settlements",
   "fubon_close_date": "2026-12-24",
   "fubon_collected_at": "2026-12-24 13:35:12",
@@ -12,7 +12,7 @@
       "date": "2026-12-24",
       "mark": 38287,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TX",
@@ -20,7 +20,7 @@
       "date": "2026-12-24",
       "mark": 38434,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TX",
@@ -28,7 +28,7 @@
       "date": "2026-12-24",
       "mark": 38581,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TX",
@@ -36,7 +36,7 @@
       "date": "2026-12-24",
       "mark": 38959,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TX",
@@ -44,7 +44,7 @@
       "date": "2026-12-24",
       "mark": 38854,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TX",
@@ -52,7 +52,7 @@
       "date": "2026-12-24",
       "mark": 39206,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "MTX",
@@ -60,7 +60,7 @@
       "date": "2026-12-24",
       "mark": 38287,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "MTX",
@@ -68,7 +68,7 @@
       "date": "2026-12-24",
       "mark": 38434,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "MTX",
@@ -76,7 +76,7 @@
       "date": "2026-12-24",
       "mark": 38581,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "MTX",
@@ -84,7 +84,7 @@
       "date": "2026-12-24",
       "mark": 38959,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "MTX",
@@ -92,7 +92,7 @@
       "date": "2026-12-24",
       "mark": 38854,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "MTX",
@@ -100,7 +100,7 @@
       "date": "2026-12-24",
       "mark": 39206,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TMF",
@@ -108,7 +108,7 @@
       "date": "2026-12-24",
       "mark": 38287,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TMF",
@@ -116,7 +116,7 @@
       "date": "2026-12-24",
       "mark": 38434,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TMF",
@@ -124,7 +124,7 @@
       "date": "2026-12-24",
       "mark": 38581,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TMF",
@@ -132,7 +132,7 @@
       "date": "2026-12-24",
       "mark": 38959,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TMF",
@@ -140,7 +140,7 @@
       "date": "2026-12-24",
       "mark": 38854,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     },
     {
       "product": "TMF",
@@ -148,7 +148,7 @@
       "date": "2026-12-24",
       "mark": 39206,
       "markAt": "2026-12-24T13:45:00+08:00",
-      "source": "TAIFEX futDailyMarketExcel 一般時段結算價"
+      "source": "TAIFEX DailyMarketReportFut 一般時段結算價"
     }
   ]
 }
