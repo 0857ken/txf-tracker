@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 20:45:55",
+  "updated_at": "2026-12-25 20:34:37",
   "symbol": "0050",
   "target": [
     {
@@ -1008,7 +1008,7 @@
       "high": 89.7,
       "low": 88.2,
       "close": 89.25,
-      "volume": 74884759
+      "volume": 72333138
     }
   ],
   "benchmark_close": [
