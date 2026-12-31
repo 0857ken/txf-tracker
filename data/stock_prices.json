@@ -1,107 +1,107 @@
 {
-  "updated_at": "2026-12-30 15:36:01",
+  "updated_at": "2026-12-31 15:40:46",
   "prices": {
     "00685l": {
-      "price": 7.93,
-      "prev_close": 7.19,
-      "change": 0.74,
-      "change_pct": 10.29,
-      "as_of": "2026-12-30 13:30:01"
+      "price": 7.82,
+      "prev_close": 7.53,
+      "change": 0.29,
+      "change_pct": 3.85,
+      "as_of": "2026-12-31 13:30:01"
     },
     "1595": {
-      "price": 51.3,
-      "prev_close": 51.2,
-      "change": 0.1,
-      "change_pct": 0.2,
-      "as_of": "2026-12-30 13:30:11"
+      "price": 51.2,
+      "prev_close": 51.4,
+      "change": -0.2,
+      "change_pct": -0.39,
+      "as_of": "2026-12-31 13:30:11"
     },
     "1815": {
-      "price": 87.8,
-      "prev_close": 88.6,
-      "change": -0.8,
-      "change_pct": -0.9,
-      "as_of": "2026-12-30 13:30:07"
+      "price": 86.2,
+      "prev_close": 86.9,
+      "change": -0.7,
+      "change_pct": -0.81,
+      "as_of": "2026-12-31 13:30:07"
     },
     "2368": {
-      "price": 622.0,
-      "prev_close": 587.0,
-      "change": 35.0,
-      "change_pct": 5.96,
-      "as_of": "2026-12-30 13:30:01"
+      "price": 619.0,
+      "prev_close": 612.0,
+      "change": 7.0,
+      "change_pct": 1.14,
+      "as_of": "2026-12-31 13:30:02"
     },
     "3305": {
-      "price": 103.5,
-      "prev_close": 105.5,
-      "change": -2.0,
-      "change_pct": -1.9,
-      "as_of": "2026-12-30 13:30:03"
+      "price": 103.0,
+      "prev_close": 107.5,
+      "change": -4.5,
+      "change_pct": -4.19,
+      "as_of": "2026-12-31 13:30:34"
     },
     "3715": {
-      "price": 157.5,
-      "prev_close": 151.5,
-      "change": 6.0,
-      "change_pct": 3.96,
-      "as_of": "2026-12-30 13:30:12"
+      "price": 163.5,
+      "prev_close": 159.5,
+      "change": 4.0,
+      "change_pct": 2.51,
+      "as_of": "2026-12-31 13:30:11"
     },
     "6924": {
       "price": 109.5,
-      "prev_close": 111.0,
-      "change": -1.5,
-      "change_pct": -1.35,
-      "as_of": "2026-12-30 12:47:00"
+      "prev_close": 108.0,
+      "change": 1.5,
+      "change_pct": 1.39,
+      "as_of": "2026-12-31 13:30:08"
     },
     "8021": {
-      "price": 209.5,
-      "prev_close": 192.0,
-      "change": 17.5,
-      "change_pct": 9.11,
-      "as_of": "2026-12-30 13:30:20"
+      "price": 211.0,
+      "prev_close": 197.0,
+      "change": 14.0,
+      "change_pct": 7.11,
+      "as_of": "2026-12-31 13:30:21"
     },
     "3044": {
-      "price": 500.0,
-      "prev_close": 476.5,
-      "change": 23.5,
-      "change_pct": 4.93,
-      "as_of": "2026-12-30 13:30:12"
+      "price": 499.5,
+      "prev_close": 482.0,
+      "change": 17.5,
+      "change_pct": 3.63,
+      "as_of": "2026-12-31 13:30:10"
     },
     "6213": {
-      "price": 432.0,
-      "prev_close": 392.0,
-      "change": 40.0,
-      "change_pct": 10.2,
-      "as_of": "2026-12-30 13:30:02"
+      "price": 421.0,
+      "prev_close": 407.5,
+      "change": 13.5,
+      "change_pct": 3.31,
+      "as_of": "2026-12-31 13:30:04"
     },
     "1727": {
-      "price": 53.2,
-      "prev_close": 54.4,
+      "price": 52.7,
+      "prev_close": 53.9,
       "change": -1.2,
-      "change_pct": -2.21,
-      "as_of": "2026-12-30 13:30:11"
+      "change_pct": -2.23,
+      "as_of": "2026-12-31 13:30:20"
     },
     "2059": {
-      "price": 6250.0,
-      "prev_close": 5220.0,
-      "change": 1030.0,
-      "change_pct": 19.73,
-      "as_of": "2026-12-30 13:30:23"
+      "price": 6200.0,
+      "prev_close": 5525.0,
+      "change": 675.0,
+      "change_pct": 12.22,
+      "as_of": "2026-12-31 13:30:12"
     },
     "4169": {
       "price": null,
       "error": "HTTP Error 404: Not Found"
     },
     "2351": {
-      "price": 112.0,
+      "price": 111.5,
       "prev_close": 105.5,
-      "change": 6.5,
-      "change_pct": 6.16,
-      "as_of": "2026-12-30 13:30:20"
+      "change": 6.0,
+      "change_pct": 5.69,
+      "as_of": "2026-12-31 13:30:19"
     },
     "5439": {
-      "price": 106.5,
-      "prev_close": 98.7,
-      "change": 7.8,
-      "change_pct": 7.9,
-      "as_of": "2026-12-30 13:30:08"
+      "price": 106.0,
+      "prev_close": 102.5,
+      "change": 3.5,
+      "change_pct": 3.41,
+      "as_of": "2026-12-31 13:30:08"
     }
   }
 }
